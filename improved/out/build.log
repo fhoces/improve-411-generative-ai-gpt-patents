@@ -1,0 +1,25 @@
+documents 17081773 dropped, no usable date 0
+first utility patent number of 2010: 7640598 (03_reduce_citations.py uses 7640598)
+related documents {'continuation': 9654299, 'us-provisional-application': 5236079, 'related-publication': 5082533, 'continuation-in-part': 3163858, 'division': 2767385, 'reissue': 42946, 'substitution': 1388, 'continuing-reissue': 3, 'us-reexamination-reissue-merger': 3}
+applications 11927574 families by our rule 10003568
+WIPO families with a United States document 11751 ; with a document number 11751 ; with a document found 11751
+  published 2010 to 2020: families 6225 found 6225 ; documents 14431 found 14430
+  family check: WIPO families checked 6225
+  family check: with more than one United States application 1398
+  family check: of those, kept in one family by our rule 1234
+  family check: families of our rule that hold two or more WIPO families 28
+  family check: families of our rule checked 6547
+citations read 73351995 with an unknown document 793988 inside a family 1452287
+citations read 73351995 with an unknown document 793988 inside a family 137496
+   rule  year  genai_families  all_families  genai_cited  all_cited  share_pct
+default  2010             240        290788          201     198005   0.101513
+default  2011             197        272869          163     188746   0.086359
+default  2012             238        275230          183     193833   0.094411
+default  2013             256        291056          213     206367   0.103214
+default  2014             318        312026          253     221703   0.114117
+default  2015             333        316134          260     221643   0.117306
+default  2016             345        310064          293     217302   0.134835
+default  2017             515        302512          433     210246   0.205949
+default  2018             726        304191          627     208623   0.300542
+default  2019            1363        314206         1151     205186   0.560954
+default  2020            1694        331557         1254     190547   0.658105

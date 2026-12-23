@@ -1,0 +1,12 @@
+choice	options	chosen	why	place in the paper
+patent database	OECD STI Micro-data Lab, March 2025; PatentsView, 31 December 2024	PatentsView	the OECD page refuses a script; PatentsView is public and open. It holds only citations made by United States grants	PDF p. 33
+what a family is	continuation, division, reissue or same foreign priorities; each application alone	joined applications; documents on the WIPO list keep WIPO's family	nearest public equivalent of the simple patent family of the paper; a continuation in part adds a priority, so it starts a new family	PDF p. 31
+publication year of a generative AI family	WIPO's year (first publication anywhere); first United States publication	WIPO's year	its counts by year agree with the paper's Figure A A.1	PDF p. 60
+publication year of the other families	first publication anywhere; first United States publication	first United States publication	the only one in PatentsView	PDF p. 31
+three-year window	difference of publication years 0 to 3; 1096 days	difference of publication years 0 to 3	the paper counts in publication years	PDF p. 31
+date of the citing patent	first publication of its family; its grant	first publication of its family	the paper works at the family level	PDF p. 31
+citations inside a family	keep; drop	drop	a family citing itself is not use by another invention	not stated
+who added the citation	examiner and applicant; examiner only	both	the paper names no restriction	not stated
+denominator	families with a utility document; designs, plants and reissues too	families with a utility document	the paper speaks of inventions	PDF p. 31
+breakthrough line of Figure 4.6	compute; leave out	leave out	not the main output; it rests on one to six generative AI families a year, too few for a 4 percent comparison	PDF p. 31
+citing family first published in a year before the cited one	leave out; count	leave out	a forward citation is a later one. Counting them gives 0.099 percent in 2010 and 0.637 in 2020 (out/second_count_families.tsv)	not stated

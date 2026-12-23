@@ -1,0 +1,67 @@
+rule	year	genai_families	all_families	genai_cited	all_cited	share_pct
+default	2010	240	290788	201	198005	0.10151
+default	2011	197	272869	163	188746	0.08636
+default	2012	238	275230	183	193833	0.09441
+default	2013	256	291056	213	206367	0.10321
+default	2014	318	312026	253	221703	0.11412
+default	2015	333	316134	260	221643	0.11731
+default	2016	345	310064	293	217302	0.13484
+default	2017	515	302512	433	210246	0.20595
+default	2018	726	304191	627	208623	0.30054
+default	2019	1363	314206	1151	205186	0.56095
+default	2020	1694	331557	1254	190547	0.65811
+first United States publication for both	2010	189	290737	163	197967	0.08234
+first United States publication for both	2011	193	272865	166	188749	0.08795
+first United States publication for both	2012	233	275225	192	193842	0.09905
+first United States publication for both	2013	237	291037	199	206353	0.09644
+first United States publication for both	2014	303	312011	253	221703	0.11412
+first United States publication for both	2015	305	316106	250	221633	0.11280
+first United States publication for both	2016	327	310046	293	217302	0.13484
+first United States publication for both	2017	430	302427	378	210191	0.17984
+first United States publication for both	2018	583	304048	523	208519	0.25082
+first United States publication for both	2019	1021	313864	944	204979	0.46053
+first United States publication for both	2020	1457	331320	1228	190521	0.64455
+three years counted in days, United States dates	2010	189	290737	154	180616	0.08526
+three years counted in days, United States dates	2011	193	272865	159	172508	0.09217
+three years counted in days, United States dates	2012	233	275225	178	177845	0.10009
+three years counted in days, United States dates	2013	237	291037	192	190301	0.10089
+three years counted in days, United States dates	2014	303	312011	244	204944	0.11906
+three years counted in days, United States dates	2015	305	316106	239	205029	0.11657
+three years counted in days, United States dates	2016	327	310046	277	201241	0.13765
+three years counted in days, United States dates	2017	430	302427	361	194217	0.18587
+three years counted in days, United States dates	2018	583	304048	511	193905	0.26353
+three years counted in days, United States dates	2019	1021	313864	925	191746	0.48241
+three years counted in days, United States dates	2020	1457	331320	1200	179114	0.66996
+citing document dated by its grant	2010	240	290788	112	119757	0.09352
+citing document dated by its grant	2011	197	272869	105	121947	0.08610
+citing document dated by its grant	2012	238	275230	110	131523	0.08364
+citing document dated by its grant	2013	256	291056	147	144220	0.10193
+citing document dated by its grant	2014	318	312026	172	159052	0.10814
+citing document dated by its grant	2015	333	316134	173	160656	0.10768
+citing document dated by its grant	2016	345	310064	214	164753	0.12989
+citing document dated by its grant	2017	515	302512	339	163958	0.20676
+citing document dated by its grant	2018	726	304191	528	167241	0.31571
+citing document dated by its grant	2019	1363	314206	961	171145	0.56151
+citing document dated by its grant	2020	1694	331557	1135	170780	0.66460
+designs, plants and reissues in the denominator	2010	240	311891	201	213736	0.09404
+designs, plants and reissues in the denominator	2011	197	292715	163	203403	0.08014
+designs, plants and reissues in the denominator	2012	238	295453	183	208974	0.08757
+designs, plants and reissues in the denominator	2013	256	312877	213	223324	0.09538
+designs, plants and reissues in the denominator	2014	318	334431	253	239190	0.10577
+designs, plants and reissues in the denominator	2015	333	340271	260	241070	0.10785
+designs, plants and reissues in the denominator	2016	345	336555	293	239110	0.12254
+designs, plants and reissues in the denominator	2017	515	330176	433	233135	0.18573
+designs, plants and reissues in the denominator	2018	726	331462	627	231156	0.27125
+designs, plants and reissues in the denominator	2019	1363	344200	1151	229896	0.50066
+designs, plants and reissues in the denominator	2020	1694	361924	1254	215782	0.58114
+each application is its own family	2010	240	348835	199	229110	0.08686
+each application is its own family	2011	197	335878	160	224159	0.07138
+each application is its own family	2012	238	347618	173	234452	0.07379
+each application is its own family	2013	256	365979	207	246916	0.08383
+each application is its own family	2014	318	400779	252	267894	0.09407
+each application is its own family	2015	333	402350	251	266592	0.09415
+each application is its own family	2016	345	402746	292	266694	0.10949
+each application is its own family	2017	515	397203	429	263971	0.16252
+each application is its own family	2018	726	398604	627	259745	0.24139
+each application is its own family	2019	1363	420663	1151	261817	0.43962
+each application is its own family	2020	1694	438839	1257	245022	0.51302
