@@ -81,3 +81,7 @@ The authors published no files. Everything is in `improved/`.
 - code/: the seven scripts. test/: the made-up tests and their result.
 - out/: shares.tsv (main result), shares_variants.tsv (the default and the other rules), family_check.tsv, second_count.txt, second_count_families.tsv, documents_by_year.tsv, checks.txt, choices.tsv, printed_values.tsv, run logs.
 - inputs/SOURCES.tsv: addresses, dates and hashes of the inputs.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 4 of 6, does not change.
