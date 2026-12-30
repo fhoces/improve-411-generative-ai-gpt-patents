@@ -5,8 +5,8 @@
 | Study | Is Generative AI a General Purpose Technology?: Implications for Productivity and Policy |
 | Authors | Flavio Calvino, Daniel Haerle and Sarah Liu, 2025 |
 | Version used | OECD Artificial Intelligence Papers No. 40, June 2025, https://doi.org/10.1787/704e2d12-en |
-| Census score before | 3 of 7: no code or data published; the paper counts patents in a public OECD database |
-| Census score after | 5 of 7: the whole calculation runs from public files and the share does not match; marks "our code", "stand-in data" |
+| Census score before | 2 of 6: no code or data published; the paper counts patents in a public OECD database |
+| Census score after | 4 of 6: the whole calculation runs from public files and the share does not match; marks "our code", "stand-in data" |
 | Date | 23 December 2026 |
 | Done by | Opus 5.6 (claude-opus-5-6), under the census project's improvement protocol |
 | Cost | 8.39 dollars at API list prices: 5.87 for the searches, the code and its checks and 2.52 for the second check and this repository |
